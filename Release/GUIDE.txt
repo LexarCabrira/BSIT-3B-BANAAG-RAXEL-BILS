@@ -1,0 +1,7 @@
+#HOW TO USE
+Run BrgyLogSys.exe
+
+
+#ACCOUNT
+admin	
+123
